@@ -76,4 +76,3 @@ function calculateScore(answers: any[]) {
   // For this mock, we'll return a random score between 60 and 100
   return Math.floor(Math.random() * 41) + 60
 }
-

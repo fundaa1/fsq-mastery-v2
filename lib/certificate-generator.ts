@@ -6,4 +6,3 @@ export async function generateCertificatePdf(quizData: any): Promise<Buffer> {
   // For now, we'll just return a mock buffer
   return Buffer.from("Mock PDF Certificate")
 }
-

@@ -32,4 +32,3 @@ export async function GET(request: Request, { params }: { params: { id: string }
     return NextResponse.json({ error: "Failed to generate certificate" }, { status: 500 })
   }
 }
-

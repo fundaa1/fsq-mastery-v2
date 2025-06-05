@@ -91,4 +91,3 @@ function calculateCategoryPerformance(results: any[]) {
     totalAttempts: data.pass + data.fail,
   }))
 }
-
