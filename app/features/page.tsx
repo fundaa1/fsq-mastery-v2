@@ -1,4 +1,5 @@
 import Link from "next/link"
+import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Footer } from "@/components/footer"
@@ -89,7 +90,7 @@ export default function FeaturesPage() {
           <div className="flex items-center gap-2">
             <Link href="/">
               <div className="flex items-center gap-2">
-                <img src="/logo.png" alt="FSQ Mastery Logo" className="h-8 w-8" />
+                <Image src="/logo.png" alt="FSQ Mastery Logo" className="h-8 w-8" width={32} height={32} />
                 <span className="text-xl font-bold">FSQ Mastery</span>
               </div>
             </Link>

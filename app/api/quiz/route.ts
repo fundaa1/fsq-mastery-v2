@@ -13,6 +13,12 @@ const questions = [
   // More questions would be here in a real application
 ]
 
+// Define a type for quiz answers
+interface QuizAnswer {
+  questionId: number;
+  selectedOption: number;
+}
+
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url)
   const category = searchParams.get("category")
@@ -66,12 +72,12 @@ export async function POST(request: Request) {
 }
 
 // Helper functions
-function getRandomQuestions(questions: any[], count: number) {
+function getRandomQuestions<T>(questions: T[], count: number): T[] {
   const shuffled = [...questions].sort(() => 0.5 - Math.random())
   return shuffled.slice(0, Math.min(count, shuffled.length))
 }
 
-function calculateScore(answers: any[]) {
+function calculateScore(answers: QuizAnswer[]): number {
   // In a real app, we would compare answers with correct answers
   // For this mock, we'll return a random score between 60 and 100
   return Math.floor(Math.random() * 41) + 60

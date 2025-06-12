@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Footer } from "@/components/footer"
 import { Shield, Users, Award, BookOpen, Globe, Building } from "lucide-react"
+import Image from "next/image"
 
 export default function AboutPage() {
   const teamMembers = [
@@ -39,7 +40,7 @@ export default function AboutPage() {
           <div className="flex items-center gap-2">
             <Link href="/">
               <div className="flex items-center gap-2">
-                <img src="/logo.png" alt="FSQ Mastery Logo" className="h-8 w-8" />
+                <Image src="/logo.png" alt="FSQ Mastery Logo" className="h-8 w-8" width={32} height={32} />
                 <span className="text-xl font-bold">FSQ Mastery</span>
               </div>
             </Link>
@@ -150,7 +151,7 @@ export default function AboutPage() {
                   <h3 className="text-xl font-bold">Accessibility</h3>
                   <p className="text-gray-500 dark:text-gray-400">
                     We believe food safety education should be accessible to all food industry professionals, regardless
-                    of location or resources, which is why we've designed our platform to be intuitive and
+                    of location or resources, which is why we&apos;ve designed our platform to be intuitive and
                     user-friendly.
                   </p>
                 </CardContent>
@@ -185,10 +186,12 @@ export default function AboutPage() {
               {teamMembers.map((member, index) => (
                 <Card key={index} className="overflow-hidden">
                   <div className="aspect-square w-full">
-                    <img
+                    <Image
                       src={member.image || "/placeholder.svg"}
                       alt={member.name}
                       className="object-cover w-full h-full"
+                      width={200}
+                      height={200}
                     />
                   </div>
                   <CardContent className="p-6">

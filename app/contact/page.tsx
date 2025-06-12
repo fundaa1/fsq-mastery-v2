@@ -5,6 +5,7 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Footer } from "@/components/footer"
 import { Mail, Phone, MapPin } from "lucide-react"
+import Image from "next/image"
 
 export default function ContactPage() {
   return (
@@ -14,7 +15,7 @@ export default function ContactPage() {
           <div className="flex items-center gap-2">
             <Link href="/">
               <div className="flex items-center gap-2">
-                <img src="/logo.png" alt="FSQ Mastery Logo" className="h-8 w-8" />
+                <Image src="/logo.png" alt="FSQ Mastery Logo" className="h-8 w-8" width={32} height={32} />
                 <span className="text-xl font-bold">FSQ Mastery</span>
               </div>
             </Link>
@@ -48,7 +49,7 @@ export default function ContactPage() {
               <div className="space-y-2">
                 <h1 className="text-3xl font-bold tracking-tighter sm:text-5xl text-primary">Contact Us</h1>
                 <p className="max-w-[900px] text-gray-500 md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed dark:text-gray-400">
-                  Have questions about FSQ Mastery? We're here to help.
+                  Have questions about FSQ Mastery? We&apos;re here to help.
                 </p>
               </div>
             </div>
@@ -62,7 +63,7 @@ export default function ContactPage() {
                 <CardHeader>
                   <CardTitle>Send us a message</CardTitle>
                   <CardDescription>
-                    Fill out the form below and we'll get back to you as soon as possible.
+                    Fill out the form below and we&apos;ll get back to you as soon as possible.
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4">
