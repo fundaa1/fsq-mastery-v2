@@ -20,15 +20,7 @@ export async function login(email: string, password: string) {
   })
 }
 
-interface RegisterData {
-  name?: string;
-  email: string;
-  password?: string;
-  department?: string;
-  organization?: string;
-}
-
-export async function register(userData: RegisterData) {
+export async function register(userData: any) {
   // Simulate API call
   return new Promise<void>((resolve, reject) => {
     setTimeout(() => {

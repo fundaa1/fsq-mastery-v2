@@ -6,11 +6,11 @@ import Link from "next/link"
 
 export default function DashboardPage() {
   return (
-    <div className="space-y-8">
+    <div className="space-y-6">
       <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
         <div>
           <h2 className="text-2xl font-bold tracking-tight">Dashboard</h2>
-          <p className="text-muted-foreground">Welcome back! Here&apos;s an overview of your certification progress.</p>
+          <p className="text-muted-foreground">Welcome back! Here's an overview of your certification progress.</p>
         </div>
         <Link href="/dashboard/quiz/start">
           <Button>
@@ -19,7 +19,7 @@ export default function DashboardPage() {
           </Button>
         </Link>
       </div>
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
             <CardTitle className="text-sm font-medium">Quizzes Completed</CardTitle>
@@ -61,8 +61,8 @@ export default function DashboardPage() {
           </CardContent>
         </Card>
       </div>
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-7">
-        <Card className="col-span-4 min-w-0">
+      <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-7">
+        <Card className="col-span-4">
           <CardHeader>
             <CardTitle>Certification Progress</CardTitle>
             <CardDescription>Your progress towards completing all required certifications</CardDescription>
@@ -110,7 +110,7 @@ export default function DashboardPage() {
             </div>
           </CardContent>
         </Card>
-        <Card className="col-span-3 min-w-0">
+        <Card className="col-span-3">
           <CardHeader>
             <CardTitle>Recent Certifications</CardTitle>
             <CardDescription>Your recently earned certificates</CardDescription>

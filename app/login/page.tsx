@@ -11,7 +11,6 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { Input } from "@/components/ui/input"
 import { useToast } from "@/components/ui/use-toast"
 import { login } from "@/lib/auth"
-import Image from "next/image"
 
 const formSchema = z.object({
   email: z.string().email({
@@ -59,7 +58,7 @@ export default function LoginPage() {
     <div className="flex min-h-screen flex-col items-center justify-center bg-gray-50 dark:bg-gray-900 p-4">
       <div className="w-full max-w-md space-y-8">
         <div className="flex flex-col items-center space-y-2 text-center">
-          <Image src="/logo.png" alt="FSQ Mastery Logo" className="h-12 w-12" width={48} height={48} />
+          <img src="/logo.png" alt="FSQ Mastery Logo" className="h-12 w-12" />
           <h1 className="text-2xl font-bold">Login to FSQ Mastery</h1>
           <p className="text-sm text-gray-500 dark:text-gray-400">Enter your credentials to access your account</p>
         </div>

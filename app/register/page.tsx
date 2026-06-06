@@ -12,7 +12,6 @@ import { Input } from "@/components/ui/input"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { useToast } from "@/components/ui/use-toast"
 import { register } from "@/lib/auth"
-import Image from "next/image"
 
 const formSchema = z
   .object({
@@ -79,7 +78,7 @@ export default function RegisterPage() {
     <div className="flex min-h-screen flex-col items-center justify-center bg-gray-50 dark:bg-gray-900 p-4">
       <div className="w-full max-w-md space-y-8">
         <div className="flex flex-col items-center space-y-2 text-center">
-          <Image src="/logo.png" alt="FSQ Mastery Logo" className="h-12 w-12" width={48} height={48} />
+          <img src="/logo.png" alt="FSQ Mastery Logo" className="h-12 w-12" />
           <h1 className="text-2xl font-bold">Create an Account</h1>
           <p className="text-sm text-gray-500 dark:text-gray-400">
             Register to start your food safety certification journey

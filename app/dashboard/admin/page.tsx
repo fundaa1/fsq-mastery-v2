@@ -16,11 +16,13 @@ import {
   PieChart,
   Pie,
   Cell,
-} from "recharts"
+} from "@/components/ui/chart"
 import { Download, Plus, Search, Users } from "lucide-react"
 import { Input } from "@/components/ui/input"
 
 export default function AdminDashboardPage() {
+  const [activeTab, setActiveTab] = useState("overview")
+
   // Mock data for charts
   const departmentData = [
     { name: "Production", value: 78 },
@@ -58,7 +60,7 @@ export default function AdminDashboardPage() {
         </div>
       </div>
 
-      <Tabs defaultValue="overview">
+      <Tabs defaultValue="overview" onValueChange={setActiveTab}>
         <TabsList className="grid w-full grid-cols-3 md:w-auto">
           <TabsTrigger value="overview">Overview</TabsTrigger>
           <TabsTrigger value="users">Users</TabsTrigger>

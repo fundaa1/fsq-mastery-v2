@@ -1,17 +1,8 @@
 import { NextResponse } from "next/server"
 import { generateQuizInsights } from "@/lib/ai-analytics"
 
-// Define a type for quiz results
-interface QuizResult {
-  userId: string;
-  department: string;
-  category: string;
-  score: number;
-  incorrectQuestions: number[];
-}
-
 // Mock quiz results data
-const mockQuizResults: QuizResult[] = [
+const mockQuizResults = [
   {
     userId: "user-1",
     department: "Production",
@@ -63,7 +54,7 @@ export async function GET() {
 }
 
 // Helper functions
-function calculateDepartmentAverages(results: QuizResult[]) {
+function calculateDepartmentAverages(results: any[]) {
   const departments: Record<string, { total: number; count: number }> = {}
 
   results.forEach((result) => {
@@ -80,7 +71,7 @@ function calculateDepartmentAverages(results: QuizResult[]) {
   }))
 }
 
-function calculateCategoryPerformance(results: QuizResult[]) {
+function calculateCategoryPerformance(results: any[]) {
   const categories: Record<string, { pass: number; fail: number }> = {}
 
   results.forEach((result) => {

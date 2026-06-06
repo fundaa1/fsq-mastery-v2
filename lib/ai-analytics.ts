@@ -1,15 +1,7 @@
 import { generateText } from "ai"
 import { openai } from "@ai-sdk/openai"
 
-interface QuizResult {
-  userId: string;
-  department: string;
-  category: string;
-  score: number;
-  incorrectQuestions: number[];
-}
-
-export async function generateQuizInsights(quizResults: QuizResult[]) {
+export async function generateQuizInsights(quizResults: any[]) {
   try {
     // Prepare the data for the AI model
     const resultsData = quizResults.map((result) => ({
